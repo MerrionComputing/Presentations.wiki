@@ -8,6 +8,10 @@ The need for changes can come from external drivers (customer requests, regulato
 
 ### Identifying and defining a requirement
 
+**Scope**
+
+**Definition of done**
+
 ### Greenfield build v. Buy and integrate
 
 In order to guide the decision on what should be created in house we split the entirety of the business process into [domains](https://medium.com/nick-tune-tech-strategy-blog/core-domain-patterns-941f89446af5) which are then classified  as being core to the business,  supporting and generic.
