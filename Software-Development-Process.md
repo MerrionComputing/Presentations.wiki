@@ -4,6 +4,8 @@ At its most elemental, a software development process needs to address four ques
 
 ##  Analysis – What should we build?
 
+The need for changes can come from external drivers (customer requests, regulatory changes), from competitor matching, from internal efficiencies or from speculative investigation.  All putative changes need to have analysis performed on them to identify if and how they should be undertaken.
+
 ### Identifying and defining a requirement
 
 ### Greenfield build v. Buy and integrate
