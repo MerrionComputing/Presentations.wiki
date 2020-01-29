@@ -10,7 +10,15 @@ The need for changes can come from external drivers (customer requests, regulato
 
 **Scope**
 
+There should be a checklist of questions used to help define the scope of any change.  This list would be based on both business domain knowledge and knowledge of the existing system structure.  Where an item is considered to be _out of scope_ this still needs to be noted with an appropriate comment.  In addition each change request will have unique features not covered by a common checklist that still need to be analysed.
+
 **Definition of done**
+
+The proofs required to decide that a particular change has been done need to be documented up-front.  What tests will be performed and what results would be expected, what new user interface changes would be available and what new or altered process flows would occur.
+
+**Interfaces**
+
+Where a change interacts with the existing system or with third party data or functionality providers, the rules of the interaction (as interfaces) need to be documented and ownership of these interfaces established.
 
 ### Greenfield build v. Buy and integrate
 
