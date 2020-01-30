@@ -51,3 +51,6 @@ We can reduce the number of run-time errors by adopting some coding standards an
 
 There is no single prescriptive software development process that is guaranteed to work in all circumstances so there is a need to evaluate what we are doing and to see where improvements can be made.
 
+**Retrospectives**
+
+Periodically or at defined points in the project life cycle performing a retrospective analysis along the lines of What went well, what went wrong, what can we improve? 
