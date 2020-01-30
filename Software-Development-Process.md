@@ -53,4 +53,4 @@ There is no single prescriptive software development process that is guaranteed 
 
 **Retrospectives**
 
-Periodically or at defined points in the project life cycle performing a retrospective analysis along the lines of What went well, what went wrong, what can we improve? 
+Periodically or at defined points in the project life cycle performing a retrospective analysis along the lines of _What went well, what went wrong, what can we improve?_  Any lessons learned can then be fed back into the software development process although care should be taken to prevent it becoming formulaic or overly bureaucratic.
